@@ -1,0 +1,29 @@
+[
+  {
+    "index": 0,
+    "file": "inputs/cat-whiskers-motion-1080p.mp4",
+    "source_sha256": "0180b18db45102e9ab45cff0c4614092e5bf278bd3b94434bc0bc6ccb5736bd3",
+    "start_frame": 0,
+    "end_frame": 120,
+    "original_sha256": "68603b59386477a2c81f202409c3625a3969f584d9f22d9db7e4dcaaaf6b5ae8",
+    "role": "cat-whiskers-motion"
+  },
+  {
+    "index": 1,
+    "file": "inputs/dog-crossing-snow-1080p.mp4",
+    "source_sha256": "621fa9a1fbb45ce906ec3cb93b08b97270bb6870ea61515a54e35b214070a75e",
+    "start_frame": 0,
+    "end_frame": 120,
+    "original_sha256": "3082e744f32fe1948ed445da180d21d920bd2908646c5603977336d2d526be1f",
+    "role": "dog-crossing-snow"
+  },
+  {
+    "index": 2,
+    "file": "inputs/tram-wires-and-rails-1080p.mp4",
+    "source_sha256": "641176d24430eed9220c132d2229cd57a006227ffcc87e6adf9b9d6d23f5e1d1",
+    "start_frame": 0,
+    "end_frame": 120,
+    "original_sha256": "5804706db4c456929c89e2b112562baa47c2035c96c9276435ef15d8d2c247be",
+    "role": "tram-wires-and-rails"
+  }
+]
