@@ -12,7 +12,7 @@ The comparison files are 24 fps viewing layouts made from the separate 4K export
 
 ## Reproduce one export
 
-On Windows with a supported NVIDIA RTX GPU and driver, download [NVEncC 9.43](https://github.com/rigaya/NVEnc/releases/tag/9.43) and any one of the 1080p inputs above. Run this PowerShell command from the folder containing the executable. If the executable is on your path, omit the leading `.`. Pass the path to the downloaded clip after `-i`. Mode 19 is High Bitrate Ultra. [NVIDIA’s mode table](https://docs.nvidia.com/maxine/vfx/latest/Filters/VideoSuperResolution.html)
+On Windows with a supported NVIDIA RTX GPU and driver, download [NVEncC 9.43](https://github.com/rigaya/NVEnc/releases/tag/9.43) and any one of the 1080p inputs above. Run this PowerShell command from the folder containing the executable. If the executable is on your PATH, use `NVEncC64.exe`. Pass the path to the downloaded clip after `-i`. Mode 19 is High Bitrate Ultra. [NVIDIA’s mode table](https://docs.nvidia.com/maxine/vfx/latest/Filters/VideoSuperResolution.html)
 
 ~~~text
 .\NVEncC64.exe --avhw --codec h264 --preset p5 --cqp 16 --profile high --colormatrix auto --colorprim auto --transfer auto --colorrange auto --output-res 3840x2160 --vpp-resize algo=ngx-vsr,vsr-quality=19,vsr-strength=1 -i input.mp4 -o output-4k.mp4
